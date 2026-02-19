@@ -1,0 +1,969 @@
+{
+  "version": "1.0.0",
+  "passRules": {
+    "minAccuracyDefault": 95,
+    "failStreakForAssistMode": 3
+  },
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Setup & Home Row Basics",
+      "targetTier": "Beginner",
+      "lessons": [
+        {
+          "id": "m1-l1",
+          "title": "Finger Map",
+          "contentType": "pattern",
+          "description": "Learn finger zones and home-row resting keys.",
+          "layoutFocus": ["home"],
+          "targetWpm": 0,
+          "minAccuracy": 0,
+          "durationSec": 90,
+          "unlockAfter": null,
+          "textPool": [
+            "Place index fingers on F and J.",
+            "Keep wrists relaxed and elbows neutral."
+          ],
+          "assistTextPool": ["F and J are home anchors."]
+        },
+        {
+          "id": "m1-l2",
+          "title": "F J Anchors",
+          "contentType": "pattern",
+          "description": "Stabilize index finger anchors.",
+          "layoutFocus": ["home"],
+          "targetWpm": 8,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m1-l1",
+          "textPool": ["ffff jjjj fjfj jfjf", "fjfj fjfj jfjf fjjf"],
+          "assistTextPool": ["ff jj fj jf"]
+        },
+        {
+          "id": "m1-l3",
+          "title": "D K Reach",
+          "contentType": "pattern",
+          "description": "Practice middle-finger keys on home row.",
+          "layoutFocus": ["home"],
+          "targetWpm": 9,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m1-l2",
+          "textPool": ["dddd kkkk dkdk kdkd", "ddkk dkdkkd kkdd"],
+          "assistTextPool": ["dd kk dk kd"]
+        },
+        {
+          "id": "m1-l4",
+          "title": "S L Reach",
+          "contentType": "pattern",
+          "description": "Practice ring-finger keys on home row.",
+          "layoutFocus": ["home"],
+          "targetWpm": 10,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m1-l3",
+          "textPool": ["ssss llll slsl lsls", "ssll slls llss"],
+          "assistTextPool": ["ss ll sl ls"]
+        },
+        {
+          "id": "m1-l5",
+          "title": "A ; Reach",
+          "contentType": "pattern",
+          "description": "Practice pinky home-row keys.",
+          "layoutFocus": ["home"],
+          "targetWpm": 11,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m1-l4",
+          "textPool": ["aaaa ;;;; a;a; ;a;a", "aa;; a;aa ;;aa"],
+          "assistTextPool": ["aa ;; a; ;a"]
+        },
+        {
+          "id": "m1-l6",
+          "title": "Home Row Mix",
+          "contentType": "pattern",
+          "description": "Combine full home row letters.",
+          "layoutFocus": ["home"],
+          "targetWpm": 12,
+          "minAccuracy": 95,
+          "durationSec": 75,
+          "unlockAfter": "m1-l5",
+          "textPool": ["asdf jkl; asdf ;lkj", "sad fall ask flask"],
+          "assistTextPool": ["asdf jkl;", "ask sad lad"]
+        },
+        {
+          "id": "m1-l7",
+          "title": "Checkpoint: Home Row",
+          "contentType": "test",
+          "description": "Checkpoint with home-row words.",
+          "layoutFocus": ["home"],
+          "targetWpm": 14,
+          "minAccuracy": 95,
+          "durationSec": 90,
+          "unlockAfter": "m1-l6",
+          "textPool": ["sad flask all falls; ask dad; lad", "all lads ask; fall as sad as dad"],
+          "assistTextPool": ["sad lad ask", "all fall"]
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Top Row Introduction",
+      "targetTier": "Beginner",
+      "lessons": [
+        {
+          "id": "m2-l1",
+          "title": "R U",
+          "contentType": "pattern",
+          "description": "Index reach to top row.",
+          "layoutFocus": ["top", "home"],
+          "targetWpm": 12,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m1-l7",
+          "textPool": ["ruru rurr urur", "fur jury rural"],
+          "assistTextPool": ["ru ur rr uu"]
+        },
+        {
+          "id": "m2-l2",
+          "title": "E I",
+          "contentType": "pattern",
+          "description": "Middle-finger top row reach.",
+          "layoutFocus": ["top", "home"],
+          "targetWpm": 13,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m2-l1",
+          "textPool": ["eiei ieie", "life filed side"],
+          "assistTextPool": ["ei ie ee ii"]
+        },
+        {
+          "id": "m2-l3",
+          "title": "W O",
+          "contentType": "pattern",
+          "description": "Ring-finger top row reach.",
+          "layoutFocus": ["top", "home"],
+          "targetWpm": 14,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m2-l2",
+          "textPool": ["wowo owow", "slow owl flow"],
+          "assistTextPool": ["wo ow ww oo"]
+        },
+        {
+          "id": "m2-l4",
+          "title": "Q P",
+          "contentType": "pattern",
+          "description": "Pinky top row reach.",
+          "layoutFocus": ["top", "home"],
+          "targetWpm": 14,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m2-l3",
+          "textPool": ["qpqp pqpq", "quip app"],
+          "assistTextPool": ["qp pq qq pp"]
+        },
+        {
+          "id": "m2-l5",
+          "title": "T Y",
+          "contentType": "pattern",
+          "description": "Top row index neighbors.",
+          "layoutFocus": ["top", "home"],
+          "targetWpm": 15,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m2-l4",
+          "textPool": ["tyty ytyt", "stay tasty tray"],
+          "assistTextPool": ["ty yt tt yy"]
+        },
+        {
+          "id": "m2-l6",
+          "title": "Top+Home Words",
+          "contentType": "words",
+          "description": "Use top and home row in short words.",
+          "layoutFocus": ["top", "home"],
+          "targetWpm": 16,
+          "minAccuracy": 95,
+          "durationSec": 75,
+          "unlockAfter": "m2-l5",
+          "textPool": ["tree, story, quiet, type, role", "your, quite, write, party"],
+          "assistTextPool": ["type, tree, role"]
+        },
+        {
+          "id": "m2-l7",
+          "title": "Checkpoint: Top+Home",
+          "contentType": "test",
+          "description": "Mixed top+home checkpoint.",
+          "layoutFocus": ["top", "home"],
+          "targetWpm": 18,
+          "minAccuracy": 95,
+          "durationSec": 90,
+          "unlockAfter": "m2-l6",
+          "textPool": [
+            "write your story at a quiet place",
+            "people type faster with proper posture"
+          ],
+          "assistTextPool": ["type your story", "write at home"]
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "Bottom Row Introduction",
+      "targetTier": "Developing",
+      "lessons": [
+        {
+          "id": "m3-l1",
+          "title": "V M",
+          "contentType": "pattern",
+          "description": "Index bottom-row reach.",
+          "layoutFocus": ["bottom", "home"],
+          "targetWpm": 16,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m2-l7",
+          "textPool": ["vmvm mvmv", "move vivid"],
+          "assistTextPool": ["vm mv vv mm"]
+        },
+        {
+          "id": "m3-l2",
+          "title": "C ,",
+          "contentType": "pattern",
+          "description": "Middle bottom-row reach.",
+          "layoutFocus": ["bottom", "home"],
+          "targetWpm": 17,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m3-l1",
+          "textPool": ["c,c, ,c,c", "comic, civic"],
+          "assistTextPool": ["cc ,, c, ,c"]
+        },
+        {
+          "id": "m3-l3",
+          "title": "X .",
+          "contentType": "pattern",
+          "description": "Ring bottom-row reach.",
+          "layoutFocus": ["bottom", "home"],
+          "targetWpm": 18,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m3-l2",
+          "textPool": ["x.x. .x.x", "exit. six."],
+          "assistTextPool": ["xx .. x. .x"]
+        },
+        {
+          "id": "m3-l4",
+          "title": "Z /",
+          "contentType": "pattern",
+          "description": "Pinky bottom-row reach.",
+          "layoutFocus": ["bottom", "home"],
+          "targetWpm": 18,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m3-l3",
+          "textPool": ["z/z/ /z/z", "zoo / zip /"],
+          "assistTextPool": ["zz // z/ /z"]
+        },
+        {
+          "id": "m3-l5",
+          "title": "B N",
+          "contentType": "pattern",
+          "description": "Bottom-row center transitions.",
+          "layoutFocus": ["bottom", "home"],
+          "targetWpm": 19,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m3-l4",
+          "textPool": ["bnbn nbnb", "ban, bean, neon"],
+          "assistTextPool": ["bn nb bb nn"]
+        },
+        {
+          "id": "m3-l6",
+          "title": "Bottom+Home Words",
+          "contentType": "words",
+          "description": "Short words using bottom and home keys.",
+          "layoutFocus": ["bottom", "home"],
+          "targetWpm": 20,
+          "minAccuracy": 95,
+          "durationSec": 75,
+          "unlockAfter": "m3-l5",
+          "textPool": ["calm, zinc, cabin, model, basic", "vocal, music, clean, noise"],
+          "assistTextPool": ["calm, cabin, basic"]
+        },
+        {
+          "id": "m3-l7",
+          "title": "Checkpoint: Full Alphabet",
+          "contentType": "test",
+          "description": "First checkpoint with all alphabet rows.",
+          "layoutFocus": ["home", "top", "bottom"],
+          "targetWpm": 22,
+          "minAccuracy": 95,
+          "durationSec": 90,
+          "unlockAfter": "m3-l6",
+          "textPool": [
+            "practice makes typing smooth and clean",
+            "move your fingers lightly and avoid looking down"
+          ],
+          "assistTextPool": ["practice typing daily", "move fingers lightly"]
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "title": "Core Word Building",
+      "targetTier": "Developing",
+      "lessons": [
+        {
+          "id": "m4-l1",
+          "title": "2-Letter Words",
+          "contentType": "words",
+          "description": "Frequent short words.",
+          "layoutFocus": ["home", "top", "bottom"],
+          "targetWpm": 20,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m3-l7",
+          "textPool": ["an as at in on to by we", "he it is if do go"],
+          "assistTextPool": ["an in on to"]
+        },
+        {
+          "id": "m4-l2",
+          "title": "3-Letter Words",
+          "contentType": "words",
+          "description": "Common 3-letter words.",
+          "layoutFocus": ["home", "top", "bottom"],
+          "targetWpm": 21,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m4-l1",
+          "textPool": ["cat sun red top map run", "and for not you are one"],
+          "assistTextPool": ["cat sun red"]
+        },
+        {
+          "id": "m4-l3",
+          "title": "4-Letter Words",
+          "contentType": "words",
+          "description": "Transition to longer common words.",
+          "layoutFocus": ["home", "top", "bottom"],
+          "targetWpm": 22,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m4-l2",
+          "textPool": ["time task hand type fast", "move read plan work"],
+          "assistTextPool": ["time hand type"]
+        },
+        {
+          "id": "m4-l4",
+          "title": "Common Words Set 1",
+          "contentType": "words",
+          "description": "High-frequency vocabulary set 1.",
+          "layoutFocus": ["home", "top", "bottom"],
+          "targetWpm": 23,
+          "minAccuracy": 95,
+          "durationSec": 75,
+          "unlockAfter": "m4-l3",
+          "textPool": ["the and that have with this from", "your they know want into"],
+          "assistTextPool": ["the and with this"]
+        },
+        {
+          "id": "m4-l5",
+          "title": "Common Words Set 2",
+          "contentType": "words",
+          "description": "High-frequency vocabulary set 2.",
+          "layoutFocus": ["home", "top", "bottom"],
+          "targetWpm": 24,
+          "minAccuracy": 95,
+          "durationSec": 75,
+          "unlockAfter": "m4-l4",
+          "textPool": ["about would there which when make", "like just people could after"],
+          "assistTextPool": ["about there make"]
+        },
+        {
+          "id": "m4-l6",
+          "title": "Mixed Length Stream",
+          "contentType": "words",
+          "description": "Randomized word lengths with repeats on weak letters.",
+          "layoutFocus": ["home", "top", "bottom"],
+          "targetWpm": 24,
+          "minAccuracy": 95,
+          "durationSec": 90,
+          "unlockAfter": "m4-l5",
+          "textPool": [
+            "task, smooth, input, clean, world, brisk",
+            "learn, speed, focus, align, repeat"
+          ],
+          "assistTextPool": ["task clean learn speed"]
+        },
+        {
+          "id": "m4-l7",
+          "title": "Checkpoint: Word Stream",
+          "contentType": "test",
+          "description": "Continuous word stream test.",
+          "layoutFocus": ["home", "top", "bottom"],
+          "targetWpm": 26,
+          "minAccuracy": 95,
+          "durationSec": 90,
+          "unlockAfter": "m4-l6",
+          "textPool": [
+            "typing practice builds speed and confidence over time",
+            "small daily sessions produce strong long-term accuracy"
+          ],
+          "assistTextPool": ["typing builds confidence", "daily practice helps"]
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "title": "Capitalization & Shift",
+      "targetTier": "Intermediate",
+      "lessons": [
+        {
+          "id": "m5-l1",
+          "title": "Left Shift",
+          "contentType": "pattern",
+          "description": "Use left shift for right-hand letters.",
+          "layoutFocus": ["home", "top", "shift"],
+          "targetWpm": 22,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m4-l7",
+          "textPool": ["A S D F", "Ask Safe Fast"],
+          "assistTextPool": ["A S D F"]
+        },
+        {
+          "id": "m5-l2",
+          "title": "Right Shift",
+          "contentType": "pattern",
+          "description": "Use right shift for left-hand letters.",
+          "layoutFocus": ["home", "top", "shift"],
+          "targetWpm": 22,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m5-l1",
+          "textPool": ["J K L :", "Jack Likes Jazz"],
+          "assistTextPool": ["J K L :"]
+        },
+        {
+          "id": "m5-l3",
+          "title": "Capitalized Names",
+          "contentType": "words",
+          "description": "Practice names and proper nouns.",
+          "layoutFocus": ["shift"],
+          "targetWpm": 24,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m5-l2",
+          "textPool": ["John Mary Kevin Olivia Emma", "Lucas Sofia Noah Liam Mia"],
+          "assistTextPool": ["John Mary Emma"]
+        },
+        {
+          "id": "m5-l4",
+          "title": "Sentence Starts",
+          "contentType": "sentence",
+          "description": "Uppercase first letter in sentences.",
+          "layoutFocus": ["shift", "symbols"],
+          "targetWpm": 25,
+          "minAccuracy": 95,
+          "durationSec": 75,
+          "unlockAfter": "m5-l3",
+          "textPool": ["Typing well takes daily practice.", "Good posture helps reduce fatigue."],
+          "assistTextPool": ["Typing takes practice."]
+        },
+        {
+          "id": "m5-l5",
+          "title": "Case Mixing",
+          "contentType": "sentence",
+          "description": "Alternate between uppercase and lowercase smoothly.",
+          "layoutFocus": ["shift"],
+          "targetWpm": 26,
+          "minAccuracy": 95,
+          "durationSec": 75,
+          "unlockAfter": "m5-l4",
+          "textPool": ["My Team Uses Fast Typing Habits.", "We Build Better Skills With Focus."],
+          "assistTextPool": ["My Team Types Fast."]
+        },
+        {
+          "id": "m5-l6",
+          "title": "Checkpoint: Capitals",
+          "contentType": "test",
+          "description": "Paragraph checkpoint with capitalization.",
+          "layoutFocus": ["shift", "symbols"],
+          "targetWpm": 27,
+          "minAccuracy": 95,
+          "durationSec": 90,
+          "unlockAfter": "m5-l5",
+          "textPool": [
+            "Alice and Bob started a Typing Club. Every Friday, they practice for twenty minutes and track progress.",
+            "During each session, they keep shoulders relaxed and eyes on the screen."
+          ],
+          "assistTextPool": ["Alice and Bob practice typing every week."]
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "title": "Numbers & Symbols",
+      "targetTier": "Intermediate",
+      "lessons": [
+        {
+          "id": "m6-l1",
+          "title": "Number Row Left",
+          "contentType": "pattern",
+          "description": "Numbers 1 to 5 with correct fingers.",
+          "layoutFocus": ["numbers"],
+          "targetWpm": 22,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m5-l6",
+          "textPool": ["12345 54321", "1 2 3 4 5"],
+          "assistTextPool": ["123 321"]
+        },
+        {
+          "id": "m6-l2",
+          "title": "Number Row Right",
+          "contentType": "pattern",
+          "description": "Numbers 6 to 0 with correct fingers.",
+          "layoutFocus": ["numbers"],
+          "targetWpm": 22,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m6-l1",
+          "textPool": ["67890 09876", "6 7 8 9 0"],
+          "assistTextPool": ["678 876"]
+        },
+        {
+          "id": "m6-l3",
+          "title": "Basic Punctuation",
+          "contentType": "sentence",
+          "description": "Use period, comma, question mark, exclamation.",
+          "layoutFocus": ["symbols"],
+          "targetWpm": 24,
+          "minAccuracy": 95,
+          "durationSec": 75,
+          "unlockAfter": "m6-l2",
+          "textPool": ["Ready, set, type!", "Can you keep accuracy high?"],
+          "assistTextPool": ["Ready, type!", "Can you type?"]
+        },
+        {
+          "id": "m6-l4",
+          "title": "Quotes and Brackets",
+          "contentType": "sentence",
+          "description": "Practice quote, apostrophe, and brackets.",
+          "layoutFocus": ["symbols"],
+          "targetWpm": 24,
+          "minAccuracy": 95,
+          "durationSec": 75,
+          "unlockAfter": "m6-l3",
+          "textPool": ["He said, 'Keep your rhythm.'", "Use [short notes] to track wins."],
+          "assistTextPool": ["He said, 'Keep going.'"]
+        },
+        {
+          "id": "m6-l5",
+          "title": "Email Patterns",
+          "contentType": "practical",
+          "description": "Type email-like strings.",
+          "layoutFocus": ["symbols", "numbers"],
+          "targetWpm": 25,
+          "minAccuracy": 95,
+          "durationSec": 75,
+          "unlockAfter": "m6-l4",
+          "textPool": ["alex.smith92@example.com", "team_lead@typing-lab.dev"],
+          "assistTextPool": ["name@example.com"]
+        },
+        {
+          "id": "m6-l6",
+          "title": "URL Patterns",
+          "contentType": "practical",
+          "description": "Type URL-like strings.",
+          "layoutFocus": ["symbols", "numbers"],
+          "targetWpm": 25,
+          "minAccuracy": 95,
+          "durationSec": 75,
+          "unlockAfter": "m6-l5",
+          "textPool": ["https://example.dev/lesson-1", "https://typing.game/start"],
+          "assistTextPool": ["https://example.dev"]
+        },
+        {
+          "id": "m6-l7",
+          "title": "Checkpoint: Symbols Mix",
+          "contentType": "test",
+          "description": "Mixed punctuation and number checkpoint.",
+          "layoutFocus": ["symbols", "numbers", "shift"],
+          "targetWpm": 27,
+          "minAccuracy": 95,
+          "durationSec": 90,
+          "unlockAfter": "m6-l6",
+          "textPool": [
+            "On March 3, 2026, we shipped v1.0! Visit https://typing.game/docs for updates.",
+            "Email support@typing.game if a lesson feels too hard."
+          ],
+          "assistTextPool": ["Visit https://typing.game.", "Email support@typing.game."]
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "title": "Sentence Fluency",
+      "targetTier": "Intermediate",
+      "lessons": [
+        {
+          "id": "m7-l1",
+          "title": "Short Sentences",
+          "contentType": "sentence",
+          "description": "Simple sentence rhythm.",
+          "layoutFocus": ["home", "top", "bottom", "symbols"],
+          "targetWpm": 26,
+          "minAccuracy": 95,
+          "durationSec": 75,
+          "unlockAfter": "m6-l7",
+          "textPool": ["I type a little every day.", "Good habits make progress steady."],
+          "assistTextPool": ["I type every day."]
+        },
+        {
+          "id": "m7-l2",
+          "title": "Medium Sentences",
+          "contentType": "sentence",
+          "description": "Longer thought units with punctuation.",
+          "layoutFocus": ["symbols", "shift"],
+          "targetWpm": 28,
+          "minAccuracy": 95,
+          "durationSec": 75,
+          "unlockAfter": "m7-l1",
+          "textPool": [
+            "When I focus on accuracy first, speed improves naturally over time.",
+            "Consistent posture and light key presses reduce typing fatigue."
+          ],
+          "assistTextPool": ["Accuracy first, speed later."]
+        },
+        {
+          "id": "m7-l3",
+          "title": "Long Sentences",
+          "contentType": "sentence",
+          "description": "Sustain flow through long lines.",
+          "layoutFocus": ["symbols", "shift"],
+          "targetWpm": 30,
+          "minAccuracy": 95,
+          "durationSec": 90,
+          "unlockAfter": "m7-l2",
+          "textPool": [
+            "Although mistakes can feel frustrating, slowing down for a few rounds usually restores control and confidence.",
+            "A reliable rhythm lets you finish longer paragraphs without rushing or tensing your hands."
+          ],
+          "assistTextPool": ["Slow down to regain control."]
+        },
+        {
+          "id": "m7-l4",
+          "title": "Line Break Handling",
+          "contentType": "paragraph",
+          "description": "Handle multi-line transitions smoothly.",
+          "layoutFocus": ["symbols", "shift"],
+          "targetWpm": 30,
+          "minAccuracy": 95,
+          "durationSec": 90,
+          "unlockAfter": "m7-l3",
+          "textPool": [
+            "Plan your session.\nStart with warm-up drills.\nFinish with one checkpoint test.",
+            "Track your progress.\nReview weak letters.\nPractice with intention."
+          ],
+          "assistTextPool": ["Start warm-up.\nThen test."]
+        },
+        {
+          "id": "m7-l5",
+          "title": "Sentence Mix",
+          "contentType": "paragraph",
+          "description": "Mixed sentence lengths and punctuation styles.",
+          "layoutFocus": ["symbols", "shift", "numbers"],
+          "targetWpm": 32,
+          "minAccuracy": 95,
+          "durationSec": 90,
+          "unlockAfter": "m7-l4",
+          "textPool": [
+            "Typing is a skill, not a race. Keep your eyes forward, breathe, and stay patient.",
+            "In 10 minutes, you can practice drills, write two paragraphs, and measure results."
+          ],
+          "assistTextPool": ["Typing is a skill. Stay patient."]
+        },
+        {
+          "id": "m7-l6",
+          "title": "Checkpoint: Multi-line",
+          "contentType": "test",
+          "description": "Paragraph checkpoint for sentence fluency.",
+          "layoutFocus": ["symbols", "shift", "numbers"],
+          "targetWpm": 34,
+          "minAccuracy": 95,
+          "durationSec": 120,
+          "unlockAfter": "m7-l5",
+          "textPool": [
+            "Today I completed three lessons and improved my accuracy by 2%.\nTomorrow I will repeat my weakest drill and then run a speed test.",
+            "Great typists stay relaxed, move efficiently, and accept small mistakes without losing rhythm."
+          ],
+          "assistTextPool": ["I completed three lessons today."]
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "title": "Real-World Typing",
+      "targetTier": "Advanced",
+      "lessons": [
+        {
+          "id": "m8-l1",
+          "title": "Chat Messages",
+          "contentType": "practical",
+          "description": "Fast conversational typing.",
+          "layoutFocus": ["symbols", "shift", "numbers"],
+          "targetWpm": 30,
+          "minAccuracy": 95,
+          "durationSec": 75,
+          "unlockAfter": "m7-l6",
+          "textPool": [
+            "Hey team, I can join in 5 minutes.",
+            "Nice work! Let's ship the update today."
+          ],
+          "assistTextPool": ["I can join in 5 minutes."]
+        },
+        {
+          "id": "m8-l2",
+          "title": "To-Do Entries",
+          "contentType": "practical",
+          "description": "Task list typing with short lines.",
+          "layoutFocus": ["symbols", "numbers"],
+          "targetWpm": 32,
+          "minAccuracy": 95,
+          "durationSec": 75,
+          "unlockAfter": "m8-l1",
+          "textPool": [
+            "1. Review lessons\n2. Practice weak keys\n3. Run checkpoint",
+            "- Buy notebook\n- Plan schedule\n- Track WPM"
+          ],
+          "assistTextPool": ["1. Practice\n2. Test"]
+        },
+        {
+          "id": "m8-l3",
+          "title": "Email Paragraphs",
+          "contentType": "practical",
+          "description": "Professional writing rhythm.",
+          "layoutFocus": ["symbols", "shift", "numbers"],
+          "targetWpm": 34,
+          "minAccuracy": 95,
+          "durationSec": 90,
+          "unlockAfter": "m8-l2",
+          "textPool": [
+            "Hi Sam,\nThanks for the update. I reviewed the draft and added comments.\nBest,\nAlex",
+            "Hello Team,\nPlease share your progress by 4:00 PM today.\nRegards,\nMina"
+          ],
+          "assistTextPool": ["Hi Team,\nPlease share updates today."]
+        },
+        {
+          "id": "m8-l4",
+          "title": "Article Snippets",
+          "contentType": "paragraph",
+          "description": "Long-form real text snippets.",
+          "layoutFocus": ["symbols", "shift"],
+          "targetWpm": 36,
+          "minAccuracy": 95,
+          "durationSec": 120,
+          "unlockAfter": "m8-l3",
+          "textPool": [
+            "Deliberate practice means selecting a small skill, measuring performance, and repeating with feedback.",
+            "A consistent routine often beats intense but irregular training sessions."
+          ],
+          "assistTextPool": ["Practice small skills with feedback."]
+        },
+        {
+          "id": "m8-l5",
+          "title": "Developer Strings",
+          "contentType": "practical",
+          "description": "Code-like and command-like typing.",
+          "layoutFocus": ["symbols", "numbers", "shift"],
+          "targetWpm": 36,
+          "minAccuracy": 95,
+          "durationSec": 90,
+          "unlockAfter": "m8-l4",
+          "textPool": [
+            "npm run build && npm run lint",
+            "const speedTarget = 42; // keep accuracy >= 95%"
+          ],
+          "assistTextPool": ["npm run build"]
+        },
+        {
+          "id": "m8-l6",
+          "title": "Checkpoint: Practical Mix",
+          "contentType": "test",
+          "description": "Mixed real-world typing checkpoint.",
+          "layoutFocus": ["symbols", "numbers", "shift"],
+          "targetWpm": 38,
+          "minAccuracy": 95,
+          "durationSec": 120,
+          "unlockAfter": "m8-l5",
+          "textPool": [
+            "Meeting note: Final demo is on Friday, Feb 20, 2026 at 10:30 AM. Share slides by Thursday night.",
+            "Status: build passed, docs updated, and onboarding lesson flow validated."
+          ],
+          "assistTextPool": ["Final demo is Friday at 10:30 AM."]
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "title": "Accuracy Recovery & Weak-Key Training",
+      "targetTier": "Advanced",
+      "lessons": [
+        {
+          "id": "m9-l1",
+          "title": "Weak-Key Drill A",
+          "contentType": "pattern",
+          "description": "Auto-generate from user top 3 error keys.",
+          "layoutFocus": ["custom"],
+          "targetWpm": 34,
+          "minAccuracy": 96,
+          "durationSec": 75,
+          "unlockAfter": "m8-l6",
+          "textPool": ["{{dynamicWeakKeySetA}}"],
+          "assistTextPool": ["{{dynamicWeakKeySetEasyA}}"]
+        },
+        {
+          "id": "m9-l2",
+          "title": "Weak-Key Drill B",
+          "contentType": "pattern",
+          "description": "Second personalized weak-key set.",
+          "layoutFocus": ["custom"],
+          "targetWpm": 35,
+          "minAccuracy": 96,
+          "durationSec": 75,
+          "unlockAfter": "m9-l1",
+          "textPool": ["{{dynamicWeakKeySetB}}"],
+          "assistTextPool": ["{{dynamicWeakKeySetEasyB}}"]
+        },
+        {
+          "id": "m9-l3",
+          "title": "Burst Accuracy",
+          "contentType": "test",
+          "description": "30-second high-focus bursts.",
+          "layoutFocus": ["custom"],
+          "targetWpm": 36,
+          "minAccuracy": 97,
+          "durationSec": 60,
+          "unlockAfter": "m9-l2",
+          "textPool": ["focus on control before speed", "clean input creates stable rhythm"],
+          "assistTextPool": ["control before speed"]
+        },
+        {
+          "id": "m9-l4",
+          "title": "Endurance Accuracy",
+          "contentType": "test",
+          "description": "2-minute continuous accuracy session.",
+          "layoutFocus": ["custom"],
+          "targetWpm": 38,
+          "minAccuracy": 97,
+          "durationSec": 120,
+          "unlockAfter": "m9-l3",
+          "textPool": [
+            "Long sessions reveal posture and rhythm issues; stay relaxed and reset when needed.",
+            "Sustained accuracy is built by pacing, breathing, and light key pressure."
+          ],
+          "assistTextPool": ["Stay relaxed and keep rhythm."]
+        },
+        {
+          "id": "m9-l5",
+          "title": "Checkpoint: Precision",
+          "contentType": "test",
+          "description": "High-accuracy checkpoint.",
+          "layoutFocus": ["custom"],
+          "targetWpm": 38,
+          "minAccuracy": 97,
+          "durationSec": 120,
+          "unlockAfter": "m9-l4",
+          "textPool": [
+            "Precision typing means moving intentionally, not forcing speed beyond current control.",
+            "Consistent 97 percent accuracy creates a reliable foundation for faster typing."
+          ],
+          "assistTextPool": ["Precision comes from control."]
+        }
+      ]
+    },
+    {
+      "id": "m10",
+      "title": "Final Mastery Path",
+      "targetTier": "Advanced",
+      "lessons": [
+        {
+          "id": "m10-l1",
+          "title": "Speed Run 60s",
+          "contentType": "test",
+          "description": "One-minute speed challenge.",
+          "layoutFocus": ["mixed"],
+          "targetWpm": 40,
+          "minAccuracy": 95,
+          "durationSec": 60,
+          "unlockAfter": "m9-l5",
+          "textPool": ["Speed follows accuracy when rhythm stays smooth and controlled."],
+          "assistTextPool": ["Rhythm and control first."]
+        },
+        {
+          "id": "m10-l2",
+          "title": "Speed Run 120s",
+          "contentType": "test",
+          "description": "Two-minute speed challenge.",
+          "layoutFocus": ["mixed"],
+          "targetWpm": 42,
+          "minAccuracy": 95,
+          "durationSec": 120,
+          "unlockAfter": "m10-l1",
+          "textPool": [
+            "Sustained speed depends on efficient movement and mental calm across long passages."
+          ],
+          "assistTextPool": ["Sustained speed needs calm focus."]
+        },
+        {
+          "id": "m10-l3",
+          "title": "Strict Accuracy",
+          "contentType": "test",
+          "description": "High-precision challenge.",
+          "layoutFocus": ["mixed"],
+          "targetWpm": 36,
+          "minAccuracy": 98,
+          "durationSec": 90,
+          "unlockAfter": "m10-l2",
+          "textPool": [
+            "Every key press matters; maintain discipline even when the pace increases."
+          ],
+          "assistTextPool": ["Every key press matters."]
+        },
+        {
+          "id": "m10-l4",
+          "title": "Marathon 5-Min",
+          "contentType": "test",
+          "description": "Extended mixed-content challenge.",
+          "layoutFocus": ["mixed"],
+          "targetWpm": 38,
+          "minAccuracy": 96,
+          "durationSec": 300,
+          "unlockAfter": "m10-l3",
+          "textPool": [
+            "This final endurance run combines words, sentences, numbers, and punctuation in one continuous session. Keep your shoulders loose, maintain breathing, and prioritize steady rhythm over short bursts.",
+            "Typing mastery is demonstrated by consistent control from the first line to the last line without major accuracy drops."
+          ],
+          "assistTextPool": ["Keep steady rhythm in long sessions."]
+        },
+        {
+          "id": "m10-l5",
+          "title": "Final Exam",
+          "contentType": "test",
+          "description": "Three-part graduation test: words, sentences, practical.",
+          "layoutFocus": ["mixed"],
+          "targetWpm": 40,
+          "minAccuracy": 97,
+          "durationSec": 240,
+          "unlockAfter": "m10-l4",
+          "textPool": [
+            "Part 1: high-frequency words and symbols.",
+            "Part 2: mixed sentence lengths.",
+            "Part 3: practical snippets including email, URLs, and commands."
+          ],
+          "assistTextPool": ["Part 1 words. Part 2 sentences. Part 3 practical."]
+        }
+      ]
+    }
+  ]
+}
