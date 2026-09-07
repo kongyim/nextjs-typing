@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { allLessons, curriculum, findLesson, nextLessonId } from '@/lib/curriculum';
+import { trackEvent } from '@/lib/analytics';
 import {
   PROGRESS_KEY,
   completionPercent,
@@ -81,6 +82,8 @@ export function TypingGame(): React.JSX.Element {
   const [finishedPassed, setFinishedPassed] = useState<boolean | null>(null);
   const [timeLeft, setTimeLeft] = useState(0);
   const [targetText, setTargetText] = useState('');
+  const [progressLoaded, setProgressLoaded] = useState(false);
+  const lastViewedLessonId = useRef<string | null>(null);
 
   const focusTypingInput = useCallback(() => {
     window.requestAnimationFrame(() => {
@@ -105,6 +108,8 @@ export function TypingGame(): React.JSX.Element {
     } catch {
       setProgress(defaultProgress());
       setSelectedLessonId(allLessons[0]?.id ?? '');
+    } finally {
+      setProgressLoaded(true);
     }
   }, []);
 
@@ -113,6 +118,14 @@ export function TypingGame(): React.JSX.Element {
   }, [progress]);
 
   const lesson = useMemo(() => findLesson(selectedLessonId) ?? allLessons[0], [selectedLessonId]);
+
+  useEffect(() => {
+    if (!progressLoaded || !lesson || lastViewedLessonId.current === lesson.id) {
+      return;
+    }
+    lastViewedLessonId.current = lesson.id;
+    trackEvent('lesson_view', { lesson_id: lesson.id, lesson_title: lesson.title });
+  }, [lesson, progressLoaded]);
 
   const assistMode = useMemo(() => {
     if (!lesson) {
@@ -223,6 +236,7 @@ export function TypingGame(): React.JSX.Element {
   const completion = completionPercent(progress);
 
   function resetJourney(): void {
+    trackEvent('button_click', { button_name: 'reset_journey', lesson_id: lesson?.id });
     const confirmed = window.confirm('Reset all progress and restart from the first lesson?');
     if (!confirmed) {
       return;
@@ -236,6 +250,7 @@ export function TypingGame(): React.JSX.Element {
     if (!lesson) {
       return;
     }
+    trackEvent('button_click', { button_name: 'retry_lesson', lesson_id: lesson.id });
     setInput('');
     setRunning(false);
     setFinished(false);
@@ -288,7 +303,14 @@ export function TypingGame(): React.JSX.Element {
                       <button
                         key={item.id}
                         type="button"
-                        onClick={() => setSelectedLessonId(item.id)}
+                        onClick={() => {
+                          trackEvent('button_click', {
+                            button_name: 'select_lesson',
+                            lesson_id: item.id,
+                            lesson_title: item.title
+                          });
+                          setSelectedLessonId(item.id);
+                        }}
                         disabled={!unlocked}
                         className={`w-full rounded-lg px-2 py-1 text-left text-xs ${
                           active
@@ -385,6 +407,10 @@ export function TypingGame(): React.JSX.Element {
                     type="button"
                     onClick={() => {
                       if (nextId) {
+                        trackEvent('button_click', {
+                          button_name: 'next_lesson',
+                          lesson_id: nextId
+                        });
                         setSelectedLessonId(nextId);
                       }
                     }}
